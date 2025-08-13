@@ -1,0 +1,178 @@
+/* Todo List container with glassy dark blue background */
+.todo-list-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: rgba(10, 25, 58, 0.85); /* darker blue */
+  border-radius: 1rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 30px rgba(10, 25, 58, 0.6);
+  color: white;
+}
+
+.todo-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.input-area {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input {
+  flex-grow: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.todo-input::placeholder {
+  color: #ccc;
+}
+
+.add-btn {
+  background: #ffbc00;
+  border-radius: 0.75rem;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: #222;
+  padding: 0 1rem;
+  font-weight: 700;
+  box-shadow: 0 4px 8px rgba(255, 188, 0, 0.7);
+  transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #e5a800;
+}
+
+.task-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* Controls container below TodoList box */
+.controls-container {
+  max-width: 600px;
+  margin: 1.5rem auto 0 auto;
+  background: rgba(255, 255, 255, 0.1); /* lighter transparent */
+  backdrop-filter: blur(16px);
+  border-radius: 1rem;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Buttons styling */
+.btn {
+  flex: 1;
+  font-weight: 600;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.75rem;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease;
+  user-select: none;
+  font-size: 1rem;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.uppercase-btn {
+  background-color: #3498db;
+}
+
+.uppercase-btn:hover {
+  background-color: #2980b9;
+}
+
+.done-btn {
+  background-color: #2ecc71;
+}
+
+.done-btn:hover {
+  background-color: #27ae60;
+}
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.task-text {
+  font-size: 1.1rem;
+  color: white;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  color: #ccc;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn {
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-btn {
+  background-color: #f87171; /* red-400 */
+  color: white;
+}
+.delete-btn:hover {
+  background-color: #ef4444; /* red-500 */
+}
+
+.uppercase-btn {
+  background-color: #60a5fa; /* blue-400 */
+  color: white;
+}
+.uppercase-btn:hover {
+  background-color: #3b82f6; /* blue-500 */
+}
+
+.done-btn {
+  background-color: #34d399; /* green-400 */
+  color: white;
+}
+.done-btn:hover {
+  background-color: #10b981; /* green-500 */
+}
+
+
+
+
+
